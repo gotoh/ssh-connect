@@ -56,8 +56,8 @@ use Microsoft Visual C, Borland C or Cygwin gcc.
 | UNIX cc | `cc connect.c -o connect` |
 | UNIX gcc | `gcc connect.c -o connect` |
 | Solaris | `gcc connect.c -o connect -lnsl -lsocket -lresolv` |
-| Microsoft Visual C/C++ |  `cl connect.c wsock32.lib advapi32.lib` |
-| Borland C |  `bcc32 connect.c wsock32.lib advapi32.lib` |
+| Microsoft Visual C/C++ |  `cl connect.c wsock32.lib iphlpapi.lib advapi32.lib` |
+| Borland C |  `bcc32 connect.c wsock32.lib iphlpapi.lib advapi32.lib` |
 | Cygwin gcc | `gcc connect.c -o connect` |
 | Mac OS/Darwin | `gcc connect.c -o connect -lresolv` |
 
